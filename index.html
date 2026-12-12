@@ -1,0 +1,10 @@
+<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>夜の周波数 ｜ 夜间频率</title><link rel=stylesheet href=style.css>
+<body><div id=art></div><div id=shade></div>
+<header><button class=logo onclick="go(0)"><i></i>79.6 <small>FM</small></button><nav></nav><button id=sound onclick="music(playing?-1:track)"><i></i><span>SOUND OFF</span></button><button id=menu onclick="document.querySelector('nav').classList.toggle('show')">☰</button></header>
+<main><label><b></b> ORIGINAL ANIMATION PROJECT</label>
+<h1>夜<em>の</em>周波数</h1>
+<div class=en>YORU NO SHUHASU</div>
+<p>如果电波能越过整座东京，你会听见我吗？</p>
+<section><button class=pink onclick="go(7)">进入互动序章　⟶</button><button onclick="movie()"><strong>▶</strong> 播放 PV</button></section></main>
+<footer><button onclick="slide(-1)">←</button><output>01</output><progress value=1 max=5></progress>05<button onclick="slide(1)">→</button><aside>TOKYO　<span id=time></span>　 JST</aside></footer>
+<article hidden></article><dialog></dialog><script src=data.js></script><script src=app.js></script>
